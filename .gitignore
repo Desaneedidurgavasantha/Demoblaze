@@ -1,0 +1,90 @@
+# DemoBlaze Playwright Automation Testing
+
+## Project Overview
+
+This project focuses on automating the DemoBlaze e-commerce website using Playwright with JavaScript.
+
+The main objective is to automate important e-commerce functionalities and validate the application's behaviour through automated test scripts.
+
+**Application:** https://www.demoblaze.com/
+
+## Technologies Used
+
+- JavaScript
+- Playwright
+- Node.js
+- Visual Studio Code
+- Git and GitHub
+
+## Modules Covered
+
+1. User Signup
+2. User Login
+3. Product Categories
+4. Product Selection
+5. Add to Cart
+6. Cart Management
+7. Place Order
+8. Logout
+
+## Framework Design
+
+This project follows the Page Object Model (POM) approach to improve code reusability and maintainability.
+
+- PageObject – Contains page locators and page-related methods.
+- PageAction – Contains reusable page actions.
+- Tests – Contains Playwright test scripts.
+- Playwright Config – Contains test execution configuration.
+
+## How to Run the Project
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the project
+
+```bash
+cd DemoBlaze-Playwright-Automation
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Install Playwright browsers
+
+```bash
+npx playwright install
+```
+
+### 5. Execute test cases
+
+```bash
+npx playwright test
+```
+
+### 6. Run tests in headed mode
+
+```bash
+npx playwright test --headed
+```
+
+### 7. View HTML report
+
+```bash
+npx playwright show-report
+```
+
+## Learning Objectives
+
+- Understand Playwright automation.
+- Implement Page Object Model.
+- Automate real-world e-commerce scenarios.
+- Work with locators and assertions.
+- Execute and validate automated test cases.
+- Understand Git and GitHub version control.
